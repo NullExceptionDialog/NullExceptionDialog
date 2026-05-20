@@ -1,5 +1,5 @@
-## Hello there 👋
-I am NullExceptionDialog. 
+## Hi 👋
+I am NullExceptionDialog (Ahmet). 
 
 I like working on C++, HTML CSS JS, C#, Python projects.
 
@@ -19,21 +19,6 @@ How to reach me:
 
 * Discord: @the.boi_efe07
 
-* Roblox and Guilded: @rolopporonomo
-
-I might have more "How to reach me" places but i forgot :skull:
-
 <!--
 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
